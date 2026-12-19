@@ -1,6 +1,6 @@
 ---
 title: "Generative Design of Cell Type-Specific RNA Splicing Elements for Programmable Gene Regulation"
-date: 2025-11-05 00:01:00 +0800
+date: 2026-12-18 12:00:00 -0500
 selected: true
 pub: "Cell"
 pub_date: "2026"

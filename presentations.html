@@ -19,12 +19,12 @@ navbar_title: Presentations
                         <strong>{{ item.title }}</strong>
                         <span class="text-muted ml-2">— {{ item.venue }}</span>
                         {% if item.video_url %}
-                        <a href="{{ item.video_url }}" target="_blank" class="ml-2">
+                        <a href="{{ item.video_url }}" target="_blank" class="ml-2 no-break">
                             Watch video <i class="fas fa-angle-double-right"></i>
                         </a>
                         {% endif %}
                     </div>
-                    <div class="ml-auto text-muted no-break"><i>{{ item.date | date: "%b %d, %Y" }}</i></div>
+                    <div class="ml-auto pl-3 text-muted no-break"><i>{{ item.date | date: "%b %d, %Y" }}</i></div>
                 </div>
             </div>
             {% endfor %}

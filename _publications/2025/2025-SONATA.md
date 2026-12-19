@@ -1,6 +1,6 @@
 ---
 title: "Securing diagonal integration of multimodal single-cell data against ambiguous mapping"
-date: 2025-06-14 00:01:00 +0800
+date: 2025-06-14 12:00:00 -0500
 selected: False
 pub: "Bioinformatics"
 pub_date: "2025"

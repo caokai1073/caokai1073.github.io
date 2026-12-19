@@ -1,4 +1,4 @@
 ---
-title: Our work "A structure-informed deep learning framework for modeling TCR-peptide-HLA interactions" was accepted by Nature Communications. <span class="badge badge-pill badge-info badge-publication">Featured</span>
-date: 2026-08-12 00:01:00 +0800
+title: Our work <a href="https://www.nature.com/articles/s41467-026-78063-1" target="_blank">StriMap</a> on modeling TCR-peptide-HLA interactions was accepted by <i>Nature Communications</i>.
+date: 2026-08-12 12:00:00 -0500
 ---

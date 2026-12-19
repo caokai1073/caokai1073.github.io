@@ -1,7 +1,7 @@
 ---
 show: true
 width: 1
-date: 2017-01-12 00:01:00 +0800
+date: 2017-01-12 12:00:00 -0500
 class: ""  # Override the default card style
 ---
 <div>

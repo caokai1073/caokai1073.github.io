@@ -1,6 +1,6 @@
 ---
 title: "Energy-Regularized Graph Learning for Multiscale Spatial Representation"
-date: 2025-08-22 00:01:00 +0800
+date: 2025-08-22 12:00:00 -0500
 selected: False
 pub: "bioRxiv"
 pub_date: "2025"

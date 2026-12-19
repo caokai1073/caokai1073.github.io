@@ -1,6 +1,6 @@
 ---
 title: "A structure-informed deep learning framework for modeling TCR-peptide-HLA interactions"
-date: 2026-03-31 00:01:00 +0800
+date: 2026-03-31 12:00:00 -0500
 selected: true
 pub: "Nature Communications"
 pub_date: "2026"

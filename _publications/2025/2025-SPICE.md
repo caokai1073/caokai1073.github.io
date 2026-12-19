@@ -2,8 +2,9 @@
 title: "Generative Design of Cell Type-Specific RNA Splicing Elements for Programmable Gene Regulation"
 date: 2025-11-05 00:01:00 +0800
 selected: true
-pub: "bioRxiv"
-pub_date: "2025"
+pub: "Cell"
+pub_date: "2026"
+pub_last: (accepted)
 cover: /assets/images/covers/SPICE.png
 authors:
 - Xi Dawn Chen*

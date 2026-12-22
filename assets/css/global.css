@@ -88,6 +88,32 @@ div.lazy {
     font-size: 100%;
 }
 
+/* Animated red "New" badge for news items */
+.badge-new {
+    font-size: 90%;
+    margin-left: 4px;
+    letter-spacing: 0.03em;
+    color: #fff;
+    background: linear-gradient(110deg, #d6203a 0%, #d6203a 40%, #ff8a7a 50%, #d6203a 60%, #d6203a 100%);
+    background-size: 250% 100%;
+    animation: badge-new-shine 2.4s linear infinite, badge-new-pulse 1.6s ease-in-out infinite;
+}
+
+@keyframes badge-new-shine {
+    from { background-position: 100% 0; }
+    to { background-position: 0% 0; }
+}
+
+@keyframes badge-new-pulse {
+    0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(214, 32, 58, 0.5); }
+    50% { transform: scale(1.08); }
+    100% { transform: scale(1); box-shadow: 0 0 0 7px rgba(214, 32, 58, 0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .badge-new { animation: none; }
+}
+
 .email-text {
     font-family: Source Code Pro, monospace;
 }
